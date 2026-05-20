@@ -1,0 +1,6 @@
+{
+  "name": "CyberGuru AI",
+  "description": "AI-powered futuristic cybersecurity learning platform, ethical hacking labs, custom cyber assistant, and threat intelligence hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
